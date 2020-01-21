@@ -20,6 +20,10 @@ Following are links to the realms in Dev, Test and Production environments, only
 2.	https://sso-test.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
 3.	https://sso.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
 
+## How to add administrative users
+
+To authorize a new user for administrative access, have them attempt to log in using their IDIR to each realm and environment. This will create the user's account in Keycloak. Then, an existing admin must log in to each realm and authorize the user by going to Users > [New User] > Groups > [Assign the "Realm Administrator" role].
+
 # OpenShift
 
 [Openshift Container Platform Admin Console](https://console.pathfinder.gov.bc.ca:8443/console/projects)
