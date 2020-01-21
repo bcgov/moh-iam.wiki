@@ -7,21 +7,21 @@ In the KeyCloak moh_idp realm, under **User Federation** add a new **ldap provid
 
 DEV Configuration should be:
 
-**Enabled **: On\
+**Enabled**: On\
 **Console Display Name** : ldap\
-**Priority **: 0\
-**Import Users **: On\
-**Edit Mode **: Writable\
+**Priority**: 0\
+**Import Users**: On\
+**Edit Mode**: Writable\
 **Sync Registrations** : Off\
-**Vendor **: Other\
+**Vendor**: Other\
 **Username LDAP attribute** : uid\
 **RDN LDAP attribute** : uid\
-**User Object Classes **: inetOrgPerson, organizationalPerson\
+**User Object Classes**: inetOrgPerson, organizationalPerson\
 **Connection URL** : ldap://{ldapServerName}:389\
-**Users DN **: o=HNET,st=BC,c=CA\
-**Bind Type **: simple\
-**Enable StartTLS **: off\
-**Bind DN **: uid={admin_user},o=HNET,st=BC,c=CA\
+**Users DN**: o=HNET,st=BC,c=CA\
+**Bind Type**: simple\
+**Enable StartTLS**: off\
+**Bind DN**: uid={admin_user},o=HNET,st=BC,c=CA\
 **Bind Credential** : {password}\
 **Search Scope** : Subtree\
 **Pagination** : off\
