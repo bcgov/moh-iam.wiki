@@ -1,0 +1,25 @@
+# Keycloak realms
+
+Keycloak realms v0t8loh2 `moh_idp` have been successfully created.
+
+Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
+
+1.	https://sso-dev.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
+2.	https://sso-test.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
+3.	https://sso.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
+
+Keycloak realms evb5nv2r `moh_applications` have been successfully created.
+
+Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
+
+1.	https://sso-dev.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
+2.	https://sso-test.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
+3.	https://sso.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
+
+# OpenShift
+
+[Openshift Container Platform Admin Console](https://console.pathfinder.gov.bc.ca:8443/console/projects)
+
+# Sharepoint
+
+[IAM Agile Project](https://hlth.sp.gov.bc.ca/sites/HLTH3/DH/FNDdel/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2Fsites%2FHLTH3%2FDH%2FFNDdel%2FShared%20Documents%2F3%20Health%20Sector%20IDAM%2FIDAM%20Prototypes%20and%20POCs%2FIAM%20Agile%20Project&View=%7B0AFC1FCE%2D4C65%2D41A5%2DACB0%2D32F3AF386B86%7D&)
