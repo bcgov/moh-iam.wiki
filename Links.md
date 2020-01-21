@@ -1,3 +1,5 @@
+**Just for critical links that can't easily be Googled.**
+
 # Keycloak realms
 
 Keycloak realms v0t8loh2 `moh_idp` have been successfully created.
