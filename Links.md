@@ -2,6 +2,8 @@
 
 # Keycloak realms
 
+_The realm names were automatically generated, but do not attempt to change them because you will lock yourself out._
+
 Keycloak realms v0t8loh2 `moh_idp` have been successfully created.
 
 Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
