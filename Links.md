@@ -4,7 +4,7 @@
 
 # Keycloak realms
 
-_The realm names were automatically generated, but do not attempt to change them because you will lock yourself out._
+_The realm names were automatically generated, but do not attempt to change them because you will lock everyone out._
 
 Keycloak realms v0t8loh2 `moh_idp` have been successfully created.
 
