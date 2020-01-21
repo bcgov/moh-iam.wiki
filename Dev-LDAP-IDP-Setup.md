@@ -24,4 +24,4 @@ DEV Configuration should be:
 **Bind DN**: uid={admin_user},o=HNET,st=BC,c=CA\
 **Bind Credential** : {password}\
 **Search Scope** : Subtree\
-**Pagination** : off\
+**Pagination** : off
