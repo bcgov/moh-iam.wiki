@@ -31,3 +31,8 @@ Following are links to the realms in Dev, Test and Production environments, only
 # Kanban board
 
 [Azure DevOps](https://dev.azure.com/cyrovalente/IAM%20Project)
+
+# BCDevOps
+
+* [DevOps Requests](https://github.com/BCDevOps/devops-requests)
+* [Getting Started on the DevOps Platform](https://developer.gov.bc.ca/Getting-Started-on-the-DevOps-Platform/How-to-Request-a-New-OpenShift-Project)
