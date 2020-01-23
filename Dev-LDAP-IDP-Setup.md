@@ -23,5 +23,6 @@ DEV Configuration should be:
 **Enable StartTLS**: off\
 **Bind DN**: uid={admin_user},o=HNET,st=BC,c=CA\
 **Bind Credential** : {password}\
+**Custom User LDAP Filter** : blank if you want all users, or a query like `(objectclass=FMDBUser)` to import the users of a single application\
 **Search Scope** : Subtree\
 **Pagination** : off
