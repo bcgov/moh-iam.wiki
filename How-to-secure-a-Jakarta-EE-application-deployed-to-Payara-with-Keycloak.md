@@ -45,7 +45,7 @@ To integrate a Java EE application with Keycloak you need two things:
 
 We have implemented a small example here: https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example
 
-References:
+# References
 
 * Blog post: [OpenID Connect in the Payara Platform 5.183](https://blog.payara.fish/openid-connect-in-the-payara-platform-5.183).
 * Payara documentation: [OpenId Connect Client](https://docs.payara.fish/documentation/ecosystem/security-connectors.html).
