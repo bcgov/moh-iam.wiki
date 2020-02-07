@@ -1,9 +1,10 @@
-### Configuring KeyCloak to Synch with the MoH LDAP
+# How to configure Keycloak to synchronize with the MoH LDAP
 
 The MoH LDAP has a custom configuration and therefore requires some specific configuration to connect with it for user federation.
 
-In the KeyCloak **moh_idp** realm, under **User Federation** add a new **ldap provider**.\
-*For anything not listed just leave the defaults
+In the Keycloak **moh_idp** realm, under **User Federation** add a new **ldap provider**.
+
+For anything not listed just leave the defaults.
 
 DEV Configuration should be:
 
