@@ -101,8 +101,10 @@ public class CallbackServlet extends HttpServlet {
 }
 ```
 
+Note that you may not need this Servlet. I think it's only needed if you don't already have some unsecured resource in your application. The adapter seems to require an unsecured channel to exchange information. (By "unsecured" I mean no authentication required, not that it doesn't use https.)
+
 References:
 
-* Blog post: [OpenID Connect in the Payara Platform 5.183](https://blog.payara.fish/openid-connect-in-the-payara-platform-5.183)
-* Payara documentation: [OpenId Connect Client](https://docs.payara.fish/documentation/ecosystem/security-connectors.html)
-* [Payara BOM file](https://docs.payara.fish/documentation/ecosystem/maven-bom.html) to be used instead of specifying payara-api version.
+* Blog post: [OpenID Connect in the Payara Platform 5.183](https://blog.payara.fish/openid-connect-in-the-payara-platform-5.183).
+* Payara documentation: [OpenId Connect Client](https://docs.payara.fish/documentation/ecosystem/security-connectors.html).
+* Payara documentation: [Payara BOM file](https://docs.payara.fish/documentation/ecosystem/maven-bom.html) to be used instead of specifying payara-api version.
