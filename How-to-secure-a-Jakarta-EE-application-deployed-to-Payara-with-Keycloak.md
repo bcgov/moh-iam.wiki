@@ -1,4 +1,4 @@
-This document describes how to manually integrate a Jakarta EE application deployed to Payara with Keycloak.
+This document describes how to secure a Jakarta EE application deployed to Payara with Keycloak.
 
 It assumes that you already have Keycloak installed and a target realm configured. In our case we are targeting the "master" Keycloak instance running on the BCDevExchange's OpenShift platform.
 
@@ -34,14 +34,9 @@ The instructions below refer to the "FMDB" application, but they can be generali
     6. Add to ID token: off
     7. Add to userinfo: off
 
-# How to configure a Java EE application deployed to Payara to use Keycloak
+# How to add the Payara OpenID Connect adapter to the application
 
-Prerequisite: An application “Client” needs to be configured in Keycloak.
-
-To integrate a Java EE application with Keycloak you need two things: 
-
-1. A class annotated with @OpenIdAuthenticationDefinition.
-2. An unsecured HTTP GET resource. This could be an unsecured page, a Servlet, a JAX-RS endpoint, etc.
+Prerequisite: An application “Client” needs to be configured in Keycloak, as described above.
 
 We have implemented a small example here: https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example
 
