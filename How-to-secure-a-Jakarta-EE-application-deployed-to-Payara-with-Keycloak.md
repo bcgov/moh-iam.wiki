@@ -9,7 +9,7 @@ Assuming these prerequisites are met, at the top-level there are two steps:
 
 # How to register a client application in Keycloak
 
-The instructions below refer to the "FMDB" application, but they can be generalized to other applications
+The instructions below sometimes refer to the "FMDB" application, but they can be generalized to other applications
 
 1. Go to https://sso-dev.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/ in your web browser.
 2. Authenticate.
@@ -21,7 +21,7 @@ The instructions below refer to the "FMDB" application, but they can be generali
 5.	On the Settings page, set:
     1. Access Type: confidential
     2. Valid Redirect URIs: https://fmdb-iam-dev.hlth.gov.bc.ca/FMDB/*
-6. On the Roles tab, click the Add Role button to create three client roles. Note that this step can also be accomplished with an ETL script:
+6. On the Roles tab, click the Add Role button to create three client roles. Note that this step can also be accomplished with an ETL script (the below are FMDB roles for example):
     1. PSDADMIN
     2. ECOGen
     3. PSDSTAFF
