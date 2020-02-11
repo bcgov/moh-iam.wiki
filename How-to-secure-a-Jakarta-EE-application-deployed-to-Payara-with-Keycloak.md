@@ -24,10 +24,10 @@ The Keycloak Client configuration and application configuration must be consiste
 6. On the Roles tab, click the Add Role button to create client roles. The example has only one role:
     1. ADMIN
 7. On the Mappers tab, click the Create button to create a mapper with these properties:
-    1. Name: KeycloakIntegrationExample Role
+    1. Name: `KeycloakIntegrationExample Role`
     2. Mapper Type: User Client Role
-    3. Client ID: KeycloakIntegrationExample
-    4. Token Claim Name: `groups`
+    3. Client ID: `KeycloakIntegrationExample`
+    4. Token Claim Name: `groups` (could be customized for readability, e.g. `fmdb_role`)
     5. Claim JSON Type: String
     6. Add to ID token: off
     7. Add to userinfo: off
