@@ -20,8 +20,8 @@ The instructions below sometimes refer to the "FMDB" application, but they can b
     3.	Root URL: leave blank
 5.	On the Settings page, set:
     1. Access Type: confidential
-    2. Valid Redirect URIs: https://fmdb-iam-dev.hlth.gov.bc.ca/FMDB/*
-6. On the Roles tab, click the Add Role button to create three client roles. Note that this step can also be accomplished with an ETL script (the below are FMDB roles for example):
+    2. Valid Redirect URIs: `https://fmdb-iam-dev.hlth.gov.bc.ca/FMDB/*`
+6. On the Roles tab, click the Add Role button to create three client roles (roles from FMDB). Note that this step can also be accomplished with an ETL script:
     1. PSDADMIN
     2. ECOGen
     3. PSDSTAFF
@@ -38,7 +38,7 @@ The instructions below sometimes refer to the "FMDB" application, but they can b
 
 Prerequisite: An application “Client” needs to be configured in Keycloak, as described above.
 
-We have implemented a well-documented example here: https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example
+We have implemented a well-documented example here: https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example.
 
 # Security API
 
