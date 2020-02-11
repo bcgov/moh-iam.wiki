@@ -9,7 +9,7 @@ Assuming these prerequisites are met, at the top-level there are two steps:
 
 # How to register a client application in Keycloak
 
-The instructions below sometimes refer to the "FMDB" application, but they can be generalized to other applications
+The instructions below sometimes refer to the "FMDB" application, but they can be generalized to other applications.
 
 1. Go to https://sso-dev.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/ in your web browser.
 2. Authenticate.
