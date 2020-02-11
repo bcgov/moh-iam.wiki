@@ -11,7 +11,7 @@ Assuming these prerequisites are met, at the top-level there are two steps:
 
 The instructions below sometimes refer to the "FMDB" application, but they can be generalized to other applications.
 
-1. Go to https://sso-dev.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/ in your web browser.
+1. Go to the Keycloak Admin Console in your web browser.
 2. Authenticate.
 3. Go to Clients.
 4. Click the Create button to create a client with these properties:
