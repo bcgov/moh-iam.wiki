@@ -16,7 +16,7 @@ The Keycloak Client configuration and application configuration must be consiste
 3. Go to Clients.
 4. Click the Create button to create a client with these properties:
     1. Client ID: `KeycloakIntegrationExample`
-    2. Client Protocol: opened-connect
+    2. Client Protocol: openid-connect
     3.	Root URL: leave blank
 5. On the Settings page, set:
     1. Access Type: confidential
