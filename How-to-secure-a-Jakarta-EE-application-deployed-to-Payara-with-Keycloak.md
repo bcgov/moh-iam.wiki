@@ -38,10 +38,13 @@ The instructions below sometimes refer to the "FMDB" application, but they can b
 
 Prerequisite: An application “Client” needs to be configured in Keycloak, as described above.
 
-We have implemented a small example here: https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example
+We have implemented a well-documented example here: https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example
+
+# Security API
+
+As explained in Payara's documentation linked below, "The Payara API provides a @OpenIdAuthenticationDefinition annotation that creates an authorization mechanism for OpenID Connect support. This works in the same way as other authorization mechanisms in the Java EE Security API." This means that you can continue to use the same Jakarta EE security APIs you are already using: web.xml security-contraints, annotations, and programmatic security. Examples are included in [keycloak-javaee-example](https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example).
 
 # References
 
 * Blog post: [OpenID Connect in the Payara Platform 5.183](https://blog.payara.fish/openid-connect-in-the-payara-platform-5.183).
 * Payara documentation: [OpenId Connect Client](https://docs.payara.fish/documentation/ecosystem/security-connectors.html).
-* Payara documentation: [Payara BOM file](https://docs.payara.fish/documentation/ecosystem/maven-bom.html) to be used instead of specifying payara-api version.
