@@ -38,6 +38,11 @@ Prerequisite: An application Client needs to be registered in Keycloak, as descr
 
 We have implemented a well-documented example here: https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example.
 
+Note: In addition to the standard configuration parameters, the Payara OpenID Connect adapter allows for 'extraParameters' in the @OpenIdAuthenticationDefinition which will be added as query parameters to the url that the user is redirected to. 
+Some use cases for query parameters include setting the:
+* **kc_idp_hint** a parameter specific to Keycloak which allows the applications to skip the IDP selection page and have the user redirected directly to the IDP login page
+* **idps_to_show** a parameter specific to the moh-app-realm Keycloak theme which allows the application to specify which IDP's should be shown on the selection page
+
 # Security API
 
 As explained in Payara's documentation linked below, "The Payara API provides a @OpenIdAuthenticationDefinition annotation that creates an authorization mechanism for OpenID Connect support. This works in the same way as other authorization mechanisms in the Java EE Security API." This means that you can continue to use the same Jakarta EE security APIs you are already using: web.xml security-contraints, annotations, and programmatic security. Examples are included in [keycloak-javaee-example](https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example).
