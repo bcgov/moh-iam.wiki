@@ -47,6 +47,10 @@ Some use cases for query parameters include setting the:
 
 As explained in Payara's documentation linked below, "The Payara API provides a @OpenIdAuthenticationDefinition annotation that creates an authorization mechanism for OpenID Connect support. This works in the same way as other authorization mechanisms in the Java EE Security API." This means that you can continue to use the same Jakarta EE security APIs you are already using: web.xml security-contraints, annotations, and programmatic security. Examples are included in [keycloak-javaee-example](https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example).
 
+# Logout
+
+In addition to invalidating the user's browser session the logout function should also make a request to the Keycloak end-session endpoint in order to clear the session from Keycloak. A sample of this implementation can be seen in the example application LogoutBean class.
+
 # References
 
 * Blog post: [OpenID Connect in the Payara Platform 5.183](https://blog.payara.fish/openid-connect-in-the-payara-platform-5.183).
