@@ -15,22 +15,27 @@ The Keycloak Client configuration and application configuration must be consiste
 2. Authenticate.
 3. Go to Clients.
 4. Click the Create button to create a client with these properties:
-    1. Client ID: `KeycloakIntegrationExample`
-    2. Client Protocol: openid-connect
-    3.	Root URL: leave blank
+   | Attribute | Value |
+   | --------- | ----- |
+   | Client ID | `KeycloakIntegrationExample` |
+   | Client Protocol | openid-connect |
+   | Root URL | leave blank |
 5. On the Settings page, set:
-    1. Access Type: confidential
-    2. Valid Redirect URIs: `https://localhost:8181/keycloak-javaee-example/callback`
-6. On the Roles tab, click the Add Role button to create client roles. The example has only one role:
-    1. ADMIN
+   | Attribute | Value |
+   | --------- | ----- |
+   | Access type | confidential |
+   | Valid Redirect URIs | `https://localhost:8181/keycloak-javaee-example/callback`
+6. On the Roles tab, click the Add Role button to create client roles. The example has only one role: ADMIN.
 7. On the Mappers tab, click the Create button to create a mapper with these properties:
-    1. Name: `KeycloakIntegrationExample Role`
-    2. Mapper Type: User Client Role
-    3. Client ID: `KeycloakIntegrationExample`
-    4. Token Claim Name: `groups` (could be customized for readability, e.g. `fmdb_role`)
-    5. Claim JSON Type: String
-    6. Add to ID token: off
-    7. Add to userinfo: off
+   | Attribute | Value |
+   | --------- | ----- |
+   | Name | `KeycloakIntegrationExample Role` |
+   | Mapper Type | User Client Role |
+   | Client ID | `KeycloakIntegrationExample` |
+   | Token Claim Name | `groups` (could be customized for readability, e.g. `fmdb_role`) |
+   | Claim JSON Type | String |
+   | Add to ID token | off |
+   | Add to userinfo | off |
 
 # How to add the Payara OpenID Connect adapter to the application
 
