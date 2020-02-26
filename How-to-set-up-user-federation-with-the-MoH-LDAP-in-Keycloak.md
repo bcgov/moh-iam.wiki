@@ -17,7 +17,7 @@ Property | Value
 **Vendor** | Other
 **Username LDAP attribute** | uid
 **RDN LDAP attribute** | uid
-**UID LDAP Attribute | uid
+**UID LDAP Attribute** | uid
 **User Object Classes** | inetOrgPerson, organizationalPerson
 **Connection URL** | ldap://{ldapServerName}:389
 **Users DN** | o=HNET,st=BC,c=CA
