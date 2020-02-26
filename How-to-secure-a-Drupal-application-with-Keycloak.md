@@ -28,11 +28,11 @@ At "Home > Administration > Configuration > Web services", configure the module 
 | ------------- | ------------- |
 | Client ID | KeycloakIntegrationExample (matches client registration in Keycloak) |
 | Client secret | [matches client secret in Keycloak] |
-| Keycloak base URL | `https://localhost:8081/auth` |
+| Keycloak base URL | `http://localhost:8081/auth` |
 | Keycloak realm | moh-users-realm (matches realm name in keycloak) |
-| Authorization endpoint | `https://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/auth` |
-| Token endpoint | `https://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/token` |
-| UserInfo endpoint | `https://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/userinfo` |
+| Authorization endpoint | `http://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/auth` |
+| Token endpoint | `http://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/token` |
+| UserInfo endpoint | `http://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/userinfo` |
 
 I used `host.docker.internal` to enable Drupal to reach Keycloak running on localhost (it's a Docker for Windows feature, and you can read about it at [docs.docker.com](https://docs.docker.com/docker-for-windows/networking/#use-cases-and-workarounds)). I needed to add "127.0.0.1 host.docker.internal" to my Windows hosts file because OpenID Connect uses browser redirects to handle authentication.
 
