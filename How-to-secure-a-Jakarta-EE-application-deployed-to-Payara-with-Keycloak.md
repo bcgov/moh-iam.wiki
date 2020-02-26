@@ -54,7 +54,7 @@ As explained in Payara's documentation linked below, "The Payara API provides a 
 
 # Logout
 
-In addition to invalidating the user's browser session the logout function should also make a request to the Keycloak end-session endpoint in order to clear the session from Keycloak. A sample of this implementation can be seen in the example application LogoutBean class.
+In addition to invalidating the user's browser session, the logout function should also make a request to the Keycloak end-session endpoint in order to clear the session from Keycloak. An example of this implementation can be seen in [LogoutBean.java](https://github.com/bcgov/moh-iam/blob/master/keycloak-javaee-example/src/main/java/ca/bc/gov/health/security/LogoutBean.java).
 
 # References
 
