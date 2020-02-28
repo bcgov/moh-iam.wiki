@@ -1,7 +1,5 @@
 **Just for critical links that can't easily be Googled.**
 
-
-
 # Keycloak realms
 
 _The realm names were automatically generated, but do not attempt to change them because you will lock everyone out._
@@ -10,21 +8,27 @@ Keycloak realms v0t8loh2 `moh_idp` have been successfully created.
 
 Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
 
-1.	https://sso-dev.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
-2.	https://sso-test.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
-3.	https://sso.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
+1. https://sso-dev.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
+2. https://sso-test.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
+3. https://sso.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
 
 Keycloak realms evb5nv2r `moh_applications` have been successfully created.
 
 Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
 
-1.	https://sso-dev.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
-2.	https://sso-test.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
-3.	https://sso.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
+1. https://sso-dev.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
+2. https://sso-test.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
+3. https://sso.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
 
 ## How to add administrative users
 
 To authorize a new user for administrative access, have them attempt to log in using their IDIR to each realm and environment. This will create the user's account in Keycloak. Then, an existing admin must log in to each realm and authorize the user by going to Users > [New User] > Groups > [Assign the "Realm Administrator" role].
+
+# MoH Keycloak install
+
+We have a business requirement to support an old LDAP server that does not have up-to-date support for TLS. To do this securely while integrating with the Keycloak instances on the OpenShift platform, we installed another instance of Keycloak on an internal network shared with the LDAP server so that we can securely expose the LDAP server as an identity provider.
+
+https://common-logon-dev.hlth.gov.bc.ca
 
 # OpenShift
 
