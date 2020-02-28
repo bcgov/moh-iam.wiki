@@ -1,4 +1,4 @@
-**Just for critical links that can't easily be Googled.**
+**Just for critical links that can't easily be Googled. Not a generic list of resources and useful documentation.**
 
 # Keycloak realms
 
@@ -27,6 +27,8 @@ To authorize a new user for administrative access, have them attempt to log in u
 # MoH Keycloak install
 
 We have a business requirement to support an old LDAP server that does not have up-to-date support for TLS. To do this securely while integrating with the Keycloak instances on the OpenShift platform, we installed another instance of Keycloak on an internal network shared with the LDAP server so that we can securely expose the LDAP server as an identity provider.
+
+Credentials on KeePass.
 
 https://common-logon-dev.hlth.gov.bc.ca
 
