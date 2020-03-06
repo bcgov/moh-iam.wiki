@@ -49,7 +49,16 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 2. Click the "Login with Keycloak" button, which redirects your browser to a Keycloak login page.
 3. Enter credentials for an existing user registered in Keycloak.
 4. Your browser will redirect to Drupal, which will display a message which reads "Thank you for applying for an account. Your account is currently pending approval by the site administrator."
-5. Log in to Drupal as an administrator, go to "People", click the "Edit" button of the user you tried to log in as, and activat the account. You can also check the "Connected Accounts" tab of that user to see that the account is "connected" to Keycloak. There is a "Disconnect from Keycloak" button there.
-6. Finally, log in as the new user and was redirected to a basic user profile page at [http://localhost/user/8](http://localhost/user/8).
+5. Log in to Drupal as an administrator, go to "People", click the "Edit" button of the user you tried to log in as, and activate the account. You can also check the "Connected Accounts" tab of that user to see that the account is "connected" to Keycloak. There is a "Disconnect from Keycloak" button there.
+6. Finally, log in as the new user and is redirected to a basic user profile page at [http://localhost/user/8](http://localhost/user/8).
 
 Note: For some reason loading Keycloak from "host.docker.internal" takes a very long time, about 30 seconds. It's irritating, but the problem only exists for this Docker-based Windows development environment.
+
+# Roles
+
+Enabling role mapping allows roles to be managed in Keycloak instead of Drupal. To use role mapping, you just need to specify the name of the role attribute in the OpenID configuration. Then, when a user logs in, the MoH Keycloak module will get the user's claims (from userinfo) and assign all roles it finds there to the Drupal user.
+
+Role mapping has some behaviours you should be aware of:
+* All of the user's current roles in Drupal are _replaced_ by the Keycloak roles.
+* An exception to the above is the Administrator role. If the user has the Administrator role, it will be not be replaced.
+* Roles will be updated every time the user logs in.
