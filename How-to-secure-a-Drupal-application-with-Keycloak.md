@@ -2,10 +2,11 @@ This document describes how to secure a Drupal application with Keycloak
 
 It assumes that you already have Keycloak installed, a target realm configured, and a client registered.
 
-Assuming these prerequisites are met, at the top-level there are two steps:
+Assuming these prerequisites are met, at the top-level there are three steps:
 
-1. Install the Keycloak OpenID and Keycloak Drupal modules.
+1. Install the MoH Keycloak OpenID and Keycloak Drupal modules.
 2. Configure the module.
+3. Add a log in button.
 
 # Test environment
 
@@ -20,7 +21,7 @@ Keycloak and Docker/Drupal were run locally on the same host. A client was confi
 
 # OpenID Connect configuration
 
-Install the OpenID Connect and Keycloak Drupal modules. You can use the Update Manager in the Drupal Admin UI or `composer`.
+Install the OpenID Connect and MoH Keycloak Drupal modules. You can use the Update Manager in the Drupal Admin UI or `composer`.
 
 At "Home > Administration > Configuration > Web services", configure the module as follows:
  
@@ -51,4 +52,4 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 5. Log in to Drupal as an administrator, go to "People", click the "Edit" button of the user you tried to log in as, and activat the account. You can also check the "Connected Accounts" tab of that user to see that the account is "connected" to Keycloak. There is a "Disconnect from Keycloak" button there.
 6. Finally, log in as the new user and was redirected to a basic user profile page at [http://localhost/user/8](http://localhost/user/8).
 
-Note: For some reason loading Keycloak from "host.docker.internal" takes a very long time, about 30 seconds. It's irritating, but I think it's a problem isolated to this exact set-up.
+Note: For some reason loading Keycloak from "host.docker.internal" takes a very long time, about 30 seconds. It's irritating, but the problem only exists for this Docker-based Windows development environment.
