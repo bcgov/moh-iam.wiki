@@ -52,5 +52,3 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 6. Finally, log in as the new user and was redirected to a basic user profile page at [http://localhost/user/8](http://localhost/user/8).
 
 Note: For some reason loading Keycloak from "host.docker.internal" takes a very long time, about 30 seconds. It's irritating, but I think it's a problem isolated to this exact set-up.
-
-# User claims mapping
