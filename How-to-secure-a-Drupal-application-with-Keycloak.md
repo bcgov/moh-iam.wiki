@@ -56,7 +56,7 @@ Note: For some reason loading Keycloak from "host.docker.internal" takes a very 
 
 # Roles
 
-Enabling role mapping allows roles to be managed in Keycloak instead of Drupal. To use role mapping, you just need to specify the name of the role attribute in the OpenID configuration. Then, when a user logs in, the MoH Keycloak module will get the user's claims (from userinfo) and assign all roles it finds there to the Drupal user.
+Enabling role mapping allows roles to be managed in Keycloak instead of Drupal. To use role mapping, you just need to specify the name of the role attribute in the OpenID configuration. Then, when a user logs in, the MoH Keycloak module will get the user's claims (from OIDC UserInfo) and assign all roles it finds there to the Drupal user.
 
 Role mapping has some behaviours you should be aware of:
 * All of the user's current roles in Drupal are _replaced_ by the Keycloak roles.
