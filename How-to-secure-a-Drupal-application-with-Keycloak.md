@@ -1,6 +1,6 @@
 This document describes how to secure a Drupal application with Keycloak
 
-It assumes that you already have Keycloak installed, a target realm configured, and a client registered.
+It assumes that you already have Keycloak installed, a target realm configured, a client registered, and, if applicable, client roles created.
 
 Assuming these prerequisites are met, at the top-level there are three steps:
 
