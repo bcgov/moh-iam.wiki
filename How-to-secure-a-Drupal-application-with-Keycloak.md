@@ -43,7 +43,7 @@ I used `host.docker.internal` to enable Drupal to reach Keycloak running on loca
 
 You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Structure > Block layout", click the "Place block" button, and choose the "OpenID Connect login" block.
 
-# Testing Keycloak integration
+# Testing log in
 
 1. Open [http://localhost/user/login](http://localhost/user/login) in your browser.
 2. Click the "Login with Keycloak" button, which redirects your browser to a Keycloak login page.
