@@ -63,3 +63,11 @@ Role mapping has some behaviours you should be aware of:
 * An exception to the above is the Administrator role. If the user has the Administrator role, it will be not be removed.
 * Roles will be updated every time the user logs in.
 * Roles must already exist in Drupal. If the Keycloak user has roles that Drupal doesn't recognize, the role will not be created or assigned.
+
+# Notes
+
+* After a user's account is created, but not activated, if they attempt to log in again, nothing happens. There is no error message or notification.
+
+# Issues
+
+* Log out is not working. If a user logs out in Drupal, they are not logged out in Keycloak. This means that when they click the Log In button again, they will be automatically authenticated without reentering their credentials.
