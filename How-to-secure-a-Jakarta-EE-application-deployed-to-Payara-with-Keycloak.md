@@ -35,6 +35,7 @@ The Keycloak Client configuration and application configuration must be consiste
    | Token Claim Name | `groups` (could be customized for readability, e.g. `fmdb_role`) |
    | Claim JSON Type | String |
    | Add to ID token | off |
+   | Add to access token | on |
    | Add to userinfo | off |
 
 # How to add the Payara OpenID Connect adapter to the application
