@@ -45,3 +45,5 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 # Links
 
 * [The MoH Keycloak module source code](https://github.com/bcgov/moh-iam/tree/master/keycloak-drupal-module).
+* [The base Keycloak module on Drupal.org](https://www.drupal.org/project/keycloak) with links to the OpenID module
+dependency, source code, documentation, and issues.
