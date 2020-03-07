@@ -6,16 +6,7 @@ Assuming these prerequisites are met, at the top-level there are three steps:
 
 1. Install the MoH Keycloak OpenID and Keycloak Drupal modules.
 2. Configure the module.
-3. Add a log in button.
-
-# Test environment
-
-- Windows 10
-- Docker Desktop - Community, version 2.1.0.5
-- Drupal 8 using Docker image ricardoamaro/drupal8 (listed on [drupal.org](https://www.drupal.org/docs/develop/local-server-setup/docker-development-environments))
-- [OpenID Connect Drupal module](https://www.drupal.org/project/openid_connect), version 8.x-1.0-beta5
-- [Keycloak Integration Drupal module](https://www.drupal.org/project/keycloak), version 8.x-1.3
-- Keycloak 8.0.1 on OpenJDK 11
+3. Add a login button.
 
 Keycloak and Docker/Drupal were run locally on the same host. A client was configured in Keycloak.
 
