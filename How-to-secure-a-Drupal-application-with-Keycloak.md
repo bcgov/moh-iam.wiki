@@ -42,18 +42,6 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 5. Log in to Drupal as an administrator, go to "People", click the "Edit" button of the user you tried to log in as, and activate the account. You can also check the "Connected Accounts" tab of that user to see that the account is "connected" to Keycloak. There is a "Disconnect from Keycloak" button there.
 6. Finally, log in as the new user and is redirected to a basic user profile page at [http://localhost/user/8](http://localhost/user/8).
 
-Note: For some reason loading Keycloak from "host.docker.internal" takes a very long time, about 30 seconds. It's irritating, but the problem only exists for this Docker-based Windows development environment.
-
-# Roles
-
-Enabling role mapping allows roles to be managed in Keycloak instead of Drupal. To use role mapping, you just need to specify the role attribute name in the OpenID configuration. Then, when a user logs in, the MoH Keycloak module will get the user's claims (from OIDC UserInfo) and assign all roles it finds there to the Drupal user.
-
-Role mapping has some behaviours you should be aware of:
-* All of the user's current roles in Drupal are _replaced_ by the Keycloak roles. This means that the user's existing roles are removed.
-* An exception to the above is the Administrator role. If the user has the Administrator role, it will be not be removed.
-* Roles will be updated every time the user logs in.
-* Roles must already exist in Drupal. If the Keycloak user has roles that Drupal doesn't recognize, the role will not be created or assigned.
-
 # Links
 
 * [The MoH Keycloak module source code](https://github.com/bcgov/moh-iam/tree/master/keycloak-drupal-module).
