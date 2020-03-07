@@ -2,6 +2,8 @@ This document describes how to secure a Drupal application with Keycloak
 
 It assumes that you already have Keycloak installed, a target realm configured, a client registered, and, if applicable, client roles created.
 
+Regarding client registration, you can follow the same steps as the [Java guide](https://github.com/bcgov/moh-iam/wiki/How-to-secure-a-Jakarta-EE-application-deployed-to-Payara-with-Keycloak#how-to-register-a-client-application-in-keycloak), but note that this adapter expects the user role to appear in the OpenID userinfo, not in the access token, so toggle "Add to userinfo" on in Keycloak.
+
 Assuming these prerequisites are met, at the top-level there are three steps:
 
 1. Install the MoH Keycloak OpenID and Keycloak Drupal modules.
@@ -18,13 +20,12 @@ At "Home > Administration > Configuration > Web services", configure the module 
 | ------------- | ------------- |
 | Client ID | KeycloakIntegrationExample (matches client registration in Keycloak) |
 | Client secret | [matches client secret in Keycloak] |
-| Keycloak base URL | `http://localhost:8081/auth` |
-| Keycloak realm | moh-users-realm (matches realm name in keycloak) |
-| Authorization endpoint | `http://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/auth` |
-| Token endpoint | `http://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/token` |
-| UserInfo endpoint | `http://host.docker.internal:8081/auth/realms/moh-users-realm/protocol/openid-connect/userinfo` |
-
-I used `host.docker.internal` to enable Drupal to reach Keycloak running on localhost (it's a Docker for Windows feature, and you can read about it at [docs.docker.com](https://docs.docker.com/docker-for-windows/networking/#use-cases-and-workarounds)). I needed to add "127.0.0.1 host.docker.internal" to my Windows hosts file because OpenID Connect uses browser redirects to handle authentication.
+| Keycloak base URL | `https://common-logon-dev.hlth.gov.bc.ca/auth/` |
+| Keycloak realm | moh_applications (matches realm name in Keycloak) |
+| Authorization endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/auth?idps_to_show=all` |
+| Token endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/token` |
+| UserInfo endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/userinfo` |
+| Role attribute name | groups (matches claim name of User Client Role in Keycloak) |
 
 ![image](https://user-images.githubusercontent.com/1767127/75281100-82a03c80-57c3-11ea-8708-f364c696ae2a.png)
 
@@ -45,17 +46,13 @@ Note: For some reason loading Keycloak from "host.docker.internal" takes a very 
 
 # Roles
 
-Enabling role mapping allows roles to be managed in Keycloak instead of Drupal. To use role mapping, you just need to specify the name of the role attribute in the OpenID configuration. Then, when a user logs in, the MoH Keycloak module will get the user's claims (from OIDC UserInfo) and assign all roles it finds there to the Drupal user.
+Enabling role mapping allows roles to be managed in Keycloak instead of Drupal. To use role mapping, you just need to specify the role attribute name in the OpenID configuration. Then, when a user logs in, the MoH Keycloak module will get the user's claims (from OIDC UserInfo) and assign all roles it finds there to the Drupal user.
 
 Role mapping has some behaviours you should be aware of:
 * All of the user's current roles in Drupal are _replaced_ by the Keycloak roles. This means that the user's existing roles are removed.
 * An exception to the above is the Administrator role. If the user has the Administrator role, it will be not be removed.
 * Roles will be updated every time the user logs in.
 * Roles must already exist in Drupal. If the Keycloak user has roles that Drupal doesn't recognize, the role will not be created or assigned.
-
-# Notes
-
-* After a user's account is created, but not activated, if they attempt to log in again, nothing happens. There is no error message or notification.
 
 # Issues
 
