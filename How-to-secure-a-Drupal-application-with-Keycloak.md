@@ -53,3 +53,7 @@ Role mapping has some behaviours you should be aware of:
 * An exception to the above is the Administrator role. If the user has the Administrator role, it will be not be removed.
 * Roles will be updated every time the user logs in.
 * Roles must already exist in Drupal. If the Keycloak user has roles that Drupal doesn't recognize, the role will not be created or assigned.
+
+# Links
+
+* [The MoH Keycloak module source code](https://github.com/bcgov/moh-iam/tree/master/keycloak-drupal-module).
