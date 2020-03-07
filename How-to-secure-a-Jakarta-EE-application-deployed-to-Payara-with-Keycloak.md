@@ -9,7 +9,7 @@ Assuming these prerequisites are met, at the top-level there are two steps:
 
 # How to register a client application in Keycloak
 
-The Keycloak Client configuration and application configuration must be consistent. For this How To guide we will register a Client in Keycloak for the [keycloak-javaee-example](https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example).
+The Keycloak Client configuration and application configuration must be consistent. For this guide we will register a Client in Keycloak for the [keycloak-javaee-example](https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example).
 
 1. Go to the Keycloak Admin Console in your web browser.
 2. Authenticate.
