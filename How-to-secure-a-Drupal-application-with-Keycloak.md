@@ -8,8 +8,6 @@ Assuming these prerequisites are met, at the top-level there are three steps:
 2. Configure the module.
 3. Add a login button.
 
-Keycloak and Docker/Drupal were run locally on the same host. A client was configured in Keycloak.
-
 # OpenID Connect configuration
 
 Install the OpenID Connect and MoH Keycloak Drupal modules. You can use the Update Manager in the Drupal Admin UI or `composer`.
