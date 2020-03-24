@@ -31,7 +31,7 @@ At "Home > Administration > Configuration > Web services", configure the module 
 | Client secret | [matches client secret in Keycloak] |
 | Keycloak base URL | `https://common-logon-dev.hlth.gov.bc.ca/auth/` |
 | Keycloak realm | moh_applications (matches realm name in Keycloak) |
-| Authorization endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/auth?idps_to_show=all` |
+| Authorization endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/auth?idps_to_show=all` ([idps_to_show documentation](https://github.com/bcgov/moh-iam/tree/master/keycloak-themes)) |
 | Token endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/token` |
 | UserInfo endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/userinfo` |
 | Role attribute name | groups (matches claim name of User Client Role in Keycloak) |
