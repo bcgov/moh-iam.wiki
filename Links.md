@@ -4,7 +4,7 @@
 
 _The realm names were automatically generated, but do not attempt to change them because you will lock everyone out._
 
-Keycloak realms v0t8loh2 `moh_idp` have been successfully created.
+Keycloak realms v0t8loh2 `moh_collector` have been successfully created. This realm is used to broker the IDIR and BCeID from the BCDevExchange IDIR and BCeID realms, it is used as an Identity Provider for the MoH Applications Ream within the MoH Keycloak Instance.
 
 Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
 
@@ -12,7 +12,7 @@ Following are links to the realms in Dev, Test and Production environments, only
 2. https://sso-test.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
 3. https://sso.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
 
-Keycloak realms evb5nv2r `moh_applications` have been successfully created.
+Keycloak realms evb5nv2r `moh_applications` have been successfully created. This realm is currently not in use.
 
 Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
 
