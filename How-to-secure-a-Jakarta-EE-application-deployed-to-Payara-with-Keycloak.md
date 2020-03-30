@@ -51,13 +51,13 @@ Some use cases for query parameters include setting the:
 
 # Security API
 
-As explained in Payara's documentation linked below, "The Payara API provides a @OpenIdAuthenticationDefinition annotation that creates an authorization mechanism for OpenID Connect support. This works in the same way as other authorization mechanisms in the Java EE Security API." This means that you can continue to use the same Jakarta EE security APIs you are already using: web.xml security-contraints, annotations, and programmatic security. Examples are included in [keycloak-javaee-example](https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example).
+As explained in Payara's documentation linked below, "The Payara API provides a @OpenIdAuthenticationDefinition annotation that creates an authorization mechanism for OpenID Connect support. This works in the same way as other authorization mechanisms in the Java EE Security API." This means that you can continue to use the same Jakarta EE security APIs you are already using: web.xml security-constraints, annotations, and programmatic security. Examples are included in [keycloak-javaee-example](https://github.com/bcgov/moh-iam/tree/master/keycloak-javaee-example).
 
 # Logout
 
 In addition to invalidating the user's browser session, the logout function should also make a request to the Keycloak end-session endpoint in order to clear the session from Keycloak. An example of this implementation can be seen in [LogoutBean.java](https://github.com/bcgov/moh-iam/blob/master/keycloak-javaee-example/src/main/java/ca/bc/gov/health/security/LogoutBean.java).
 
-# Proxy Considertations
+# Proxy Considerations
 
 When running the application behind a proxy, the proxy will need some extra configuration. Ensure that the proxy is correctly configured to **set X-Forwarded-For and X-Forwarded-Proto HTTP headers** and to **preserve the original 'Host' HTTP header.**
 
