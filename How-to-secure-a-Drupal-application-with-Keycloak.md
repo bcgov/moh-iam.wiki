@@ -6,7 +6,8 @@ It assumes that you already have Keycloak installed, a target realm configured, 
 
 Assuming these prerequisites are met, at the top-level there are three steps:
 
-1. Install the MoH Keycloak OpenID and Keycloak Drupal modules.
+1. Install [the OpenID Connect module](https://www.drupal.org/project/openid_connect/releases/8.x-1.0-beta5).
+1. Install [the MoH Keycloak Drupal module](https://github.com/bcgov/moh-iam/tree/master/keycloak-drupal-module).
 2. Configure the module.
 3. Add a login button.
 
@@ -39,7 +40,7 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 2. Click the "Login with Keycloak" button, which redirects your browser to a Keycloak login page.
 3. Enter credentials for an existing user registered in Keycloak.
 4. Your browser will redirect to Drupal, which will display a message which reads "Thank you for applying for an account. Your account is currently pending approval by the site administrator."
-5. Log in to Drupal as an administrator, go to "People", click the "Edit" button of the user you tried to log in as, and activate the account. You can also check the "Connected Accounts" tab of that user to see that the account is "connected" to Keycloak. There is a "Disconnect from Keycloak" button there.
+5. Log in to Drupal as an administrator, go to "People", click the "Edit" button of the user you tried to log in as, and activate the account. You can also check the "Connected Accounts" tab of that user to see that the account is "connected" to Keycloak.
 6. Finally, log in as the new user and is redirected to a basic user profile page at [http://localhost/user/8](http://localhost/user/8).
 
 # Software versions used in test environment
@@ -53,5 +54,6 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 # Links
 
 * [The MoH Keycloak module source code](https://github.com/bcgov/moh-iam/tree/master/keycloak-drupal-module).
-* [The base Keycloak module on Drupal.org](https://www.drupal.org/project/keycloak) with links to the OpenID module
+* The MoH Keycloak module is forked from [the Keycloak module on Drupal.org](https://www.drupal.org/project/keycloak) with links to the OpenID module.
+* The MoH Keycloak module depends on [the OpenID Connect module on Drupal.org](https://www.drupal.org/project/openid_connect).
 dependency, source code, documentation, and issues.
