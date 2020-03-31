@@ -29,7 +29,7 @@ At "Home > Administration > Configuration > Web services", configure the module 
 | Sign out endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/logout` |
 | Role attribute name | groups (matches claim name of User Client Role in Keycloak) |
 
-![image](https://user-images.githubusercontent.com/1767127/78053644-c0016800-7335-11ea-91e7-f27323b6b21d.png)
+![image](https://user-images.githubusercontent.com/1767127/78054590-29ce4180-7337-11ea-85c4-9e77e7d6bd11.png)
 
 # Adding a login button
 
