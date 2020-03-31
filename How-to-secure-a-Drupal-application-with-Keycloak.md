@@ -26,9 +26,10 @@ At "Home > Administration > Configuration > Web services", configure the module 
 | Authorization endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/auth?idps_to_show=all` ([idps_to_show documentation](https://github.com/bcgov/moh-iam/tree/master/keycloak-themes)) |
 | Token endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/token` |
 | UserInfo endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/userinfo` |
+| Sign out endpoint | `https://common-logon-dev.hlth.gov.bc.ca/auth/realms/moh_applications/protocol/openid-connect/logout` |
 | Role attribute name | groups (matches claim name of User Client Role in Keycloak) |
 
-![image](https://user-images.githubusercontent.com/1767127/75281100-82a03c80-57c3-11ea-8708-f364c696ae2a.png)
+![image](https://user-images.githubusercontent.com/1767127/78053644-c0016800-7335-11ea-91e7-f27323b6b21d.png)
 
 # Adding a login button
 
