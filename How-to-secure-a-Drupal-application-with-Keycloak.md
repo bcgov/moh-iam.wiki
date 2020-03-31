@@ -43,14 +43,6 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 5. Log in to Drupal as an administrator, go to "People", click the "Edit" button of the user you tried to log in as, and activate the account. You can also check the "Connected Accounts" tab of that user to see that the account is "connected" to Keycloak.
 6. Finally, log in as the new user and is redirected to a basic user profile page at [http://localhost/user/8](http://localhost/user/8).
 
-# Software versions used in test environment
-
-- Windows 10
-- Docker Desktop - Community, version 2.1.0.5
-- Drupal 8 using ddev version v1.13.0
-- [OpenID Connect Drupal module](https://www.drupal.org/project/openid_connect), version 8.x-1.0-beta5
-- Keycloak 8.0.1 on OpenJDK 11
-
 # Links
 
 * [The MoH Keycloak module source code](https://github.com/bcgov/moh-iam/tree/master/keycloak-drupal-module).
