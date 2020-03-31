@@ -2,22 +2,13 @@ This document describes how to secure a Drupal application with Keycloak.
 
 It assumes that you already have Keycloak installed, a target realm configured, a client registered, and, if applicable, client roles created.
 
-Regarding client registration, you can follow the same steps as the [Java guide](https://github.com/bcgov/moh-iam/wiki/How-to-secure-a-Jakarta-EE-application-deployed-to-Payara-with-Keycloak#how-to-register-a-client-application-in-keycloak), but note that this adapter expects the user role to appear in the OpenID userinfo, not in the access token, so toggle "Add to userinfo" on in Keycloak.
+(Regarding client registration, you can follow the same steps as the [Java guide](https://github.com/bcgov/moh-iam/wiki/How-to-secure-a-Jakarta-EE-application-deployed-to-Payara-with-Keycloak#how-to-register-a-client-application-in-keycloak), but note that this adapter expects the user role to appear in the OpenID Connect userinfo, not in the access token, so toggle "Add to userinfo" on in Keycloak.)
 
 Assuming these prerequisites are met, at the top-level there are three steps:
 
 1. Install the MoH Keycloak OpenID and Keycloak Drupal modules.
 2. Configure the module.
 3. Add a login button.
-
-# Test environment
-
-- Windows 10
-- Docker Desktop - Community, version 2.1.0.5
-- Drupal 8 using Docker image ricardoamaro/drupal8 (listed on [drupal.org](https://www.drupal.org/docs/develop/local-server-setup/docker-development-environments))
-- [OpenID Connect Drupal module](https://www.drupal.org/project/openid_connect), version 8.x-1.0-beta5
-- [Keycloak Integration Drupal module](https://www.drupal.org/project/keycloak), version 8.x-1.3
-- Keycloak 8.0.1 on OpenJDK 11
 
 # OpenID Connect configuration
 
@@ -50,6 +41,14 @@ You can add an OpenID Connect login button using the Drupal Admin UI. Go to "Str
 4. Your browser will redirect to Drupal, which will display a message which reads "Thank you for applying for an account. Your account is currently pending approval by the site administrator."
 5. Log in to Drupal as an administrator, go to "People", click the "Edit" button of the user you tried to log in as, and activate the account. You can also check the "Connected Accounts" tab of that user to see that the account is "connected" to Keycloak. There is a "Disconnect from Keycloak" button there.
 6. Finally, log in as the new user and is redirected to a basic user profile page at [http://localhost/user/8](http://localhost/user/8).
+
+# Software versions used in test environment
+
+- Windows 10
+- Docker Desktop - Community, version 2.1.0.5
+- Drupal 8 using ddev version v1.13.0
+- [OpenID Connect Drupal module](https://www.drupal.org/project/openid_connect), version 8.x-1.0-beta5
+- Keycloak 8.0.1 on OpenJDK 11
 
 # Links
 
