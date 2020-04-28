@@ -12,7 +12,7 @@ Following are links to the realms in Dev, Test and Production environments, only
 2. https://sso-test.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
 3. https://sso.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
 
-Keycloak realms evb5nv2r `moh_applications` have been successfully created. This realm is currently not in use.
+Keycloak realms evb5nv2r have been successfully created. This realm is currently not in use.
 
 Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
 
