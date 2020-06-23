@@ -57,7 +57,7 @@ As explained in Payara's documentation linked below, "The Payara API provides a 
 
 In addition to invalidating the user's browser session, the logout function should also make a request to the Keycloak end-session endpoint in order to clear the session from Keycloak. 
 
-You may want to log a user out of their IDP (e.g. SiteMinder) session. Currently the Keycloak is unable to invalidate SiteMinder sessions (such as IDIR or BCeID) that are configured as IDPs. [See this GitHub issue for details](https://github.com/bcgov/ocp-sso/issues/4). 
+The user should also be logged out of their IDP (e.g. SiteMinder) session. Currently the Keycloak is unable to invalidate SiteMinder sessions (such as IDIR or BCeID) that are configured as IDPs. [See this GitHub issue for details](https://github.com/bcgov/ocp-sso/issues/4). 
 In order to log a user out of SiteMinder you must also call the SiteMinder logout endpoint. 
 
 An example of these implementations can be seen in [LogoutBean.java](https://github.com/bcgov/moh-iam/blob/master/keycloak-javaee-example/src/main/java/ca/bc/gov/health/security/LogoutBean.java).
