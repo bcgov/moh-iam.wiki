@@ -8,16 +8,16 @@ Keycloak realms v0t8loh2 `moh_collector` have been successfully created. This re
 
 Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
 
-1. https://sso-dev.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
-2. https://sso-test.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
+1. https://dev.oidc.gov.bc.ca/auth/admin/v0t8loh2/console/
+2. https://test.oidc.gov.bc.ca/auth/admin/v0t8loh2/console/
 3. https://sso.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
 
 Keycloak realms evb5nv2r have been successfully created. This realm is currently not in use.
 
 Following are links to the realms in Dev, Test and Production environments, only admin user have access: 
 
-1. https://sso-dev.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
-2. https://sso-test.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
+1. https://dev.oidc.gov.bc.ca/auth/admin/evb5nv2r/console/
+2. https://test.oidc.gov.bc.ca/auth/admin/evb5nv2r/console/
 3. https://sso.pathfinder.gov.bc.ca/auth/admin/evb5nv2r/console/
 
 ## How to add administrative users
