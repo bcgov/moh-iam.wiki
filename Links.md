@@ -10,7 +10,7 @@ Following are links to the realms in Dev, Test and Production environments, only
 
 1. https://dev.oidc.gov.bc.ca/auth/admin/v0t8loh2/console/
 2. https://test.oidc.gov.bc.ca/auth/admin/v0t8loh2/console/
-3. https://sso.pathfinder.gov.bc.ca/auth/admin/v0t8loh2/console/
+3. https://oidc.gov.bc.ca/auth/admin/v0t8loh2/console/
 
 Keycloak realms evb5nv2r have been successfully created. This realm is currently not in use.
 
