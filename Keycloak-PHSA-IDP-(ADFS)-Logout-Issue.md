@@ -2,12 +2,16 @@ Subsequent SAML logout attempts from an ADFS Identity Provider configured in Key
 
 # Successful Logout (First Attempt)
 When logging in through PHSA the first time
+
 ![](images/1-First_PHSA_Login.png)
+
 The first time a PHSA user attempts to logout of 
+
 ![](images/2-First_PHSA_Logout.png)
 
 # Unsuccessful Logout (Subsequent Attempts <10 min of First Attempt; Same Browser Window)
 During the first logout, a **MSISSignoutProtocol** cookie with an expiry time of 10 minutes is created which can be viewed during the next login attempt (highlighted in red).
+
 ![](images/3-Second_PHSA_Login.png)
 
 ![](images/4-Second_PHSA_Logout.png)
