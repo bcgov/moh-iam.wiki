@@ -1,8 +1,8 @@
-Subsequent SAML logout attempts from an ADFS Identity Provider configured in Keycloak, such as our PHSA IDP, will result in the user remaining authenticated in PHSA as well as Keycloak, due to a failure to redirect the user back to the application login page.
+Subsequent SAML logout attempts from an ADFS Identity Provider configured in Keycloak, such as our PHSA IDP, will result in the user remaining authenticated in PHSA (despite seeing a "You have successfully signed out" message) as well as Keycloak, due to a failure to redirect the PHSA user back to the application login page.
 
 # Examples
 
-## Successful Logout - First Attempt (New Browser Window)
+## Successful Logout - First Attempt
 When logging in to our application as a PHSA user for the first time in a new browser window, there is no presence of a **MSISSignoutProtocol** cookie,
 
 ![](images/1-First_PHSA_Login.png)
@@ -10,6 +10,8 @@ When logging in to our application as a PHSA user for the first time in a new br
 After logging out of our application, the PHSA user is redirected to the application login page, as expected, with the user being successfully logged out of both PHSA and Keycloak,
 
 ![](images/2-First_PHSA_Logout.png)
+
+If the PHSA user closes their browser window at this point, they will not have issues on subsequent logout attempts.
 
 ## Unsuccessful Logout - Subsequent Attempts <10 min of First Attempt (Same Browser Window)
 However, during the previous logout, a MSISSignoutProtocol cookie with an expiry time of 10 minutes was created which can be viewed during the next login attempt for a PHSA user (provided the browser window has not been closed),
