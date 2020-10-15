@@ -14,6 +14,8 @@ After logging out of our application, the PHSA user is redirected to the applica
 If the PHSA user closes their browser window at this point, they will not have issues on subsequent logout attempts.
 
 ## Successful Logout - Subsequent Attempts (Same Browser Window; > 10 min of Last Successful Logout Attempt)
+Existing MSISSignoutProtocol cookie present on login,
+
 ![](images/3-Second_PHSA_Login.png)
 
 If the **MSISSignoutProtocol** cookie is allowed to expire and it is not present when logging out, a successful logout will be performed and a new cookie will be created with a expiry time of 10 minutes,
@@ -21,6 +23,8 @@ If the **MSISSignoutProtocol** cookie is allowed to expire and it is not present
 ![](images/2-First_PHSA_Logout.png)
 
 ## Unsuccessful Logout - Subsequent Attempts (Same Browser Window; < 10 min of Last Successful Logout Attempt)
+Existing MSISSignoutProtocol cookie present on login,
+
 ![](images/3-Second_PHSA_Login.png)
 
 If the **MSISSignoutProtocol** cookie has yet to expire and it is present when logging out, the PHSA user remains authenticated in PHSA (despite seeing a _"You have successfully signed out"_ message; confirmed by the still present **MSISAuth\*** cookies) as well as Keycloak, due to a failure to redirect the PHSA user back to the application login page,
