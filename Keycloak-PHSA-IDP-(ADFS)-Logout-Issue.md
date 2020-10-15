@@ -38,4 +38,4 @@ If the PHSA user closes their browser window at this point, they may continue to
 # References
 
 * Stack Overflow Post: [How to fix SLO with passport-saml that works on first logout but not on subsequent logouts](https://stackoverflow.com/a/61059885).
-https://stackoverflow.com/a/61059885
+* Stack Overflow Post: [ADFS 3.0 Single Sign Out with Relying Party STS](https://stackoverflow.com/a/41149627).
