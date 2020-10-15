@@ -34,3 +34,8 @@ If the **MSISSignoutProtocol** cookie has yet to expire and it is present when l
 ![](images/4-Second_PHSA_Logout.png)
 
 If the PHSA user closes their browser window at this point, they may continue to have issues on subsequent logout attempts as the **MSISAuth\*** cookies have not been handled.
+
+# References
+
+* Stack Overflow Post: [How to fix SLO with passport-saml that works on first logout but not on subsequent logouts](https://stackoverflow.com/a/61059885).
+https://stackoverflow.com/a/61059885
