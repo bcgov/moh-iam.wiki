@@ -2,7 +2,7 @@ Subsequent SAML logout attempts from an ADFS Identity Provider configured in Key
 
 # Examples
 
-## Successful Logout - First Attempt
+## Successful Logout - First Attempt (New Browser Window)
 When logging in to our application as a PHSA user for the first time in a new browser window, there is no presence of a **MSISSignoutProtocol** cookie,
 
 ![](images/1-First_PHSA_Login.png)
