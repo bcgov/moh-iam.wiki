@@ -32,3 +32,5 @@ When logging in to our application as a PHSA user in subsequent attempts with th
 If the **MSISSignoutProtocol** cookie has yet to expire and it is present when logging out, the PHSA user remains authenticated in PHSA (despite seeing a _"You have successfully signed out"_ message; confirmed by the still present **MSISAuth\*** cookies) as well as Keycloak, due to a failure to redirect the PHSA user back to the application login page,
 
 ![](images/4-Second_PHSA_Logout.png)
+
+If the PHSA user closes their browser window at this point, they may continue to have issues on subsequent logout attempts as the **MSISAuth\*** cookies have not been handled.
