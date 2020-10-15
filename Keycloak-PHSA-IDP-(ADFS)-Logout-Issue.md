@@ -14,7 +14,7 @@ After logging out of our application, the PHSA user is redirected to the applica
 If the PHSA user closes their browser window at this point, they will not have issues on subsequent logout attempts.
 
 ## Unsuccessful Logout - Subsequent Attempts <10 min of First Attempt (Same Browser Window)
-However, during the previous logout, a MSISSignoutProtocol cookie with an expiry time of 10 minutes was created which can be viewed during the next login attempt for a PHSA user (provided the browser window has not been closed),
+However, a **MSISSignoutProtocol** cookie with an expiry time of 10 minutes is created during the previous logout (provided the browser window has not been closed), which can be viewed during the next login attempt for a PHSA user,
 
 ![](images/3-Second_PHSA_Login.png)
 
