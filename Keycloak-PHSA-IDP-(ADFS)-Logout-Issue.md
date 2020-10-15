@@ -18,8 +18,8 @@ However, a **MSISSignoutProtocol** cookie with an expiry time of 10 minutes is c
 
 ![](images/3-Second_PHSA_Login.png)
 
-If the MSISSignoutProtocol cookie has yet to expire and it is present when logging out, the PHSA user remains authenticated in PHSA (despite seeing a "You have successfully signed out" message; confirmed by the still present **MSISAuth\*** cookies) as well as Keycloak, due to a failure to redirect the PHSA user back to the application login page,
+If this cookie has yet to expire and it is present when logging out, the PHSA user remains authenticated in PHSA (despite seeing a "You have successfully signed out" message; confirmed by the still present **MSISAuth\*** cookies) as well as Keycloak, due to a failure to redirect the PHSA user back to the application login page,
 
 ![](images/4-Second_PHSA_Logout.png)
 
-If the MSISSignoutProtocol cookie is allowed to expire, a successful logout will be performed and a new MSISSignoutProtocol cookie will be created with a expiry time of 10 minutes.
+If this cookie is allowed to expire and it is not present when logging out, a successful logout will be performed and a new MSISSignoutProtocol cookie will be created with a expiry time of 10 minutes.
