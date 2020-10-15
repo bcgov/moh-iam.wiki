@@ -1,4 +1,4 @@
-Subsequent SAML logout attempts from an ADFS Identity Provider configured in Keycloak, such as our PHSA IDP, will result in the user remaining authenticated in PHSA (despite seeing a "You have successfully signed out" message) as well as Keycloak, due to a failure to redirect the PHSA user back to the application login page.
+Subsequent SAML logout attempts from an ADFS Identity Provider configured in Keycloak, such as our PHSA IDP, will result in the user remaining authenticated in PHSA as well as Keycloak, due to a failure to redirect the user back to the application login page.
 
 # Examples
 
