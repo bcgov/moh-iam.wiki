@@ -32,10 +32,6 @@ Credentials on KeePass.
 
 https://common-logon-dev.hlth.gov.bc.ca
 
-# OpenShift
-
-[Openshift Container Platform Admin Console](https://console.pathfinder.gov.bc.ca:8443/console/projects)
-
 # Sharepoint
 
 [IAM Agile Project](https://hlth.sp.gov.bc.ca/sites/HLTH3/DH/FNDdel/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2Fsites%2FHLTH3%2FDH%2FFNDdel%2FShared%20Documents%2F3%20Health%20Sector%20IDAM%2FIDAM%20Prototypes%20and%20POCs%2FIAM%20Agile%20Project&View=%7B0AFC1FCE%2D4C65%2D41A5%2DACB0%2D32F3AF386B86%7D&)
